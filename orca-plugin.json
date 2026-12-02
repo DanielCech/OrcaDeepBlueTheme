@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 2,
+  "id": "deep-blue-theme",
+  "name": "Deep Blue",
+  "version": "0.1.0",
+  "description": "Night Owl's deep blue colors with soft separators and cleaner tabs.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "deep-blue",
+        "title": "Deep Blue",
+        "path": "themes/deep-blue.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "repository": "https://github.com/DanielCech/OrcaDeepBlueTheme"
+}
